@@ -1,0 +1,1 @@
+# Week 4 – Interactive Flowers & Spheres (Streamlit)\nUse sidebar to switch modes, adjust sliders, add shapes, set seed, choose palette, and save PNG.\n
